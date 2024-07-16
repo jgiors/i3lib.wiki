@@ -15,3 +15,9 @@ The logger system is designed to provide a reasonably simple logging system.
 
 # Design Details
 
+* `i3::core::MultiLogger` class which can reroute to multiple output streams.
+  * The multiple streams are stored in a public internal `std::vector<std::ostream*>`.
+* `i3::core::Logger` which contains a `MultiLogger` (*not* derived from).
+  * When this class receives a stream, it first prepends a carriage return (except maybe not the very first time), the filename plus line number. It forwards those to the `MultiLogger` as well as the received stream. However, instead of returning `*this`, it returns a reference to the contained `MultiLogger`.
+    * This trick detects the start of the line so that the filename and line number can be printed only at the start, as expected.
+* `i3::core::DebugLogger` stream which 
