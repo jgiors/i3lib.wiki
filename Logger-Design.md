@@ -39,4 +39,4 @@ The logger system is designed to provide a reasonably simple logging system.
   * Attach streams to the log instances as your app requires.
     * Reminder: The `DebugLogger` is one of the streams that can be instantiated and will write to the debug output window.
   * To "disable" a stream, do not attach any streams to it.
-  * For really intense "verbose" logging, create your own wrapper macro for the file tha needs debug logging, so it can be removed from normal builds.
+  * For really intense "verbose" logging, create your own wrapper macro for the file that needs verbose logging, so it can be removed from normal builds.
