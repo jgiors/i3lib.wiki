@@ -34,7 +34,7 @@ The logger system is designed to provide a reasonably simple logging system.
   * `i3::core::LogWarning` - Log a warning condition (mid-high level).
   * `i3::core::LogError` - Log an error condition (high-level).
   * `i3::core::LogDebug` - Log a debug-level message (lowest-level).
-* Define a DEBUG_ONLY() macro which can be used to wrap logs that should be compiled out of release builds.
+* Define a `DEBUG_ONLY()` macro which can be used to wrap logs that should be compiled out of release builds.
 * The remainder of the features are handled by the app:
   * Attach streams to the log instances as your app requires.
     * Reminder: The `DebugLogger` is one of the streams that can be instantiated and will write to the debug output window.
